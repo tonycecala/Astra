@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://astraportrait.com/">
+<title>Luminous Portraits · Tony Cecala</title>
+<style>body{margin:0;background:#080917}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style>
+<style>#luminous .lp-end{flex-wrap:wrap}</style></head><body><main><style>
+@font-face{font-family:LPBaskervville;src:url(/luminous/assets/baskervville-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:LPBaskervville;src:url(/luminous/assets/baskervville-italic.woff2) format('woff2');font-style:italic;font-display:swap}
+@font-face{font-family:LPManrope;src:url(/luminous/assets/manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+#luminous{
+  --night:#080917;--ink:#fff8eb;--gold:#ffd89e;--body:#d8d6e4;--line:#e5d4c241;
+  --display:LPBaskervville,Georgia,serif;--sans:LPManrope,system-ui,sans-serif;
+  background:var(--night);color:var(--ink);font:450 clamp(1.05rem,1.22vw,1.21rem)/1.72 var(--sans);
+  text-align:left;isolation:isolate;
+}
+#luminous *,#luminous *::after,#luminous *::before{box-sizing:border-box}
+#luminous :is(h1,h2,p,figure,figcaption,blockquote,dl,dd,dt){margin:0;padding:0;border:0;color:inherit}
+#luminous :is(a,button,summary){color:inherit;font:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+#luminous button{background:transparent;border:0;padding:0;border-radius:0}
+#luminous :focus-visible{outline:3px solid currentColor;outline-offset:5px}
+#luminous ::selection{color:var(--night);background:#ffdbab}
+#luminous svg{width:1.32em;height:1.32em;stroke:currentColor;stroke-width:1.5;fill:none;display:block;flex:none}
+#luminous .lp-symbols{position:absolute;width:0;height:0;overflow:hidden}
+#luminous .lp-shell{width:min(85.5%,1320px);margin-inline:auto}
+#luminous .lp-sky{position:relative;isolation:isolate;overflow:hidden;background:var(--night)}
+#luminous .lp-nebula{position:absolute;inset:-3%;z-index:-2;
+ background:linear-gradient(to bottom,#060714c7,transparent 28%,transparent 68%,var(--night) 97%),
+ linear-gradient(90deg,#07071980,#07071968 36%,#0d092815 71%),url(/luminous/assets/universe.webp) center/cover no-repeat}
+#luminous .lp-sky::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 47% 54% at 23% 55%,#05061796,transparent)}
+#luminous .lp-mast,#luminous .lp-end{display:flex;align-items:center;justify-content:space-between;padding-block:26px;gap:20px}
+#luminous .lp-mast{border-bottom:1px solid var(--line)}
+#luminous .lp-logo{display:inline-flex;align-items:center;gap:13px;font:400 clamp(1.3rem,1.85vw,1.8rem)/1.12 var(--display);letter-spacing:-.035em}
+#luminous .lp-logo svg{width:1.63em;height:1.63em;color:var(--gold)}
+#luminous .lp-logo small{display:block;font:600 10px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.22em;margin-top:5px;color:var(--gold)}
+#luminous nav{display:flex;align-items:center;gap:clamp(24px,3vw,52px)}
+#luminous nav a,#luminous .lp-link{display:inline-flex;align-items:center;min-height:44px;gap:9px;font:600 .94rem/1.4 var(--sans)}
+#luminous nav a:last-child{gap:0}#luminous nav a span{margin-right:.28em}#luminous nav svg{margin-left:.45em;width:17px;transform:rotate(90deg);color:var(--gold)}
+#luminous nav a:hover,#luminous .lp-link:hover{color:var(--gold);text-decoration:underline;text-underline-offset:.38em}
+#luminous .lp-hero{display:grid;grid-template-columns:56% 44%;align-items:center;min-height:clamp(640px,calc(100svh - 102px),940px);padding-block:clamp(45px,6vh,84px) clamp(58px,8vh,110px)}
+#luminous :is(h1,h2,blockquote){font:400 clamp(2.8rem,4.3vw,4.4rem)/1.1 var(--display);letter-spacing:-.038em;text-wrap:balance}
+#luminous h1{font-size:clamp(3rem,5.85vw,5.9rem);line-height:1.045;text-wrap:initial}
+#luminous em{font-family:var(--display);font-weight:400;font-style:italic;color:var(--gold)}
+#luminous h1 em{position:relative;color:#ffe6a8}
+#luminous h1 em::after{content:"";position:absolute;top:15%;left:26%;width:.25em;aspect-ratio:1;background:#fff8d3;clip-path:polygon(50% 0,56% 40%,100% 50%,56% 56%,50% 100%,44% 56%,0 50%,44% 40%);opacity:0}
+#luminous .lp-invitation{padding-block:28px}
+#luminous .lp-invitation p{margin:32px 0 36px;max-width:24em;color:#f4effb;font-size:clamp(1.1rem,1.47vw,1.42rem);line-height:1.56;text-wrap:pretty}
+#luminous .lp-cta{display:inline-flex;align-items:center;justify-content:center;gap:26px;padding:17px 25px;color:#201724;background:#ffdaa6;font:700 1rem/1.35 var(--sans);border-radius:4px;transition:background .22s}
+#luminous .lp-cta svg{transition:transform .32s ease-out}
+#luminous .lp-cta:hover{background:#ffe9bf}
+#luminous .lp-cta:hover svg{transform:translateX(4px)}
+#luminous .lp-cta:focus-visible{outline-color:var(--gold)}
+#luminous .lp-hero .lp-art{width:min(100%,clamp(320px,45svh,505px));justify-self:center}
+#luminous .lp-picture{display:block;position:relative;cursor:zoom-in;box-shadow:0 24px 72px #03020e66}
+#luminous .lp-hero .lp-picture:before{content:"";position:absolute;inset:-9px;border:1px solid #ffdfae7a;pointer-events:none}
+#luminous .lp-picture img{display:block;width:100%;height:auto;max-width:none}
+#luminous .lp-picture span{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;background:#09091ab8;width:44px;height:44px;border-radius:50%;border:1px solid #fff8ec69;transition:background .2s}
+#luminous .lp-picture:hover span{background:var(--ink);color:var(--night)}
+#luminous .lp-story .lp-picture span{top:12px;bottom:auto}
+#luminous figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:20px;color:var(--body)}
+#luminous cite{font:italic 400 1.31rem/1.3 var(--display);color:var(--ink)}
+#luminous figcaption span,#luminous .lp-controls span{font:600 .78rem/1.4 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--gold)}
+#luminous .lp-story,#luminous .lp-studio,#luminous .lp-editions{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:9%;padding-block:clamp(80px,9vw,150px)}
+#luminous .lp-story{border-top:1px solid var(--line)}
+#luminous .lp-prose p,#luminous .lp-editions p{margin-top:1.1em;color:var(--body);text-wrap:pretty}
+#luminous .lp-prose p:first-child{margin-top:0}
+#luminous .lp-link{color:var(--gold);margin-top:1.3em;gap:13px}
+#luminous .lp-river{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#030718aa,transparent 88%),url(/luminous/assets/filaments.webp) center 55%/cover no-repeat;padding-block:clamp(90px,11vw,184px)}
+#luminous blockquote{scroll-margin-top:25svh;font-size:clamp(2.3rem,4vw,4rem);line-height:1.2;text-shadow:0 2px 12px #07071e}
+#luminous .lp-river p{margin-top:1.7em;font:600 .85rem var(--sans);letter-spacing:.18em;text-transform:uppercase}
+#luminous .lp-editions{align-items:start;grid-template-columns:40% 51%}
+#luminous #lp-tony{scroll-margin-top:8vh}
+#luminous #lp-tony .lp-link{margin-top:.4em}
+#luminous details{margin-top:30px;border-block:1px solid var(--line)}
+#luminous summary{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:18px 0;list-style:none;color:var(--gold);font-weight:650;font-size:1rem}
+#luminous summary::-webkit-details-marker{display:none}
+#luminous details[open] summary svg{transform:rotate(45deg)}
+#luminous details p{font-size:1rem;padding:0 0 18px;margin-top:0}
+#luminous .lp-paper{background:#211d32;color:#f1e7db;--gold:#f6c98f;--body:#d4cbd6;--line:#e2c8cc45}
+#luminous dl div{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:18px 0;font:500 clamp(1.13rem,1.6vw,1.65rem)/1.4 var(--sans);letter-spacing:-.025em}
+#luminous dl div:first-child{padding-top:4px}
+#luminous .lp-order p{font-size:.96rem}
+#luminous .lp-end{padding-block:40px}
+#luminous .lp-end .lp-link{margin:0}
+#luminous .lp-up{transform:rotate(-90deg)}
+#luminous .lp-view{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;background:#050613;color:var(--ink);border:none;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#luminous .lp-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#luminous .lp-view::backdrop{background:var(--night)}
+html:has(#luminous .lp-view[open]){overflow:hidden}
+#luminous .lp-bar,#luminous .lp-controls{display:flex;align-items:center;gap:20px;padding:12px 4vw}
+#luminous .lp-controls{width:min(100%,750px);margin:auto;justify-content:space-between;text-align:center;padding-block:17px}
+#luminous .lp-controls span{display:block;margin-top:5px}
+#luminous .lp-count{margin-right:auto;letter-spacing:.085em;color:var(--gold);font-variant-numeric:tabular-nums}
+#luminous .lp-view button{display:grid;place-items:center;min-width:46px;min-height:46px;border:1px solid var(--line);border-radius:50%}
+#luminous .lp-view .lp-detail,#luminous .lp-view .lp-zoom{border:0;border-radius:0;font-size:.96rem;font-weight:600}
+#luminous .lp-view button:hover{color:var(--gold);border-color:var(--gold)}
+#luminous .lp-prev svg{transform:rotate(180deg)}
+#luminous .lp-stage{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#826d60 #050613;position:relative}
+#luminous .lp-stage img{display:block;margin:auto;width:100%;height:100%;object-fit:contain;cursor:zoom-in;user-select:none;touch-action:pan-y pinch-zoom}
+#luminous .lp-stage.lp-magnified img{width:var(--wide);height:var(--tall);max-width:none;cursor:zoom-out;touch-action:auto}
+@media (prefers-reduced-motion:no-preference){
+  #luminous h1 em::after{animation:lp-glint 2.6s ease-out .35s}
+  @keyframes lp-glint{0%,100%{opacity:0;transform:rotate(-30deg) scale(.2)}38%{opacity:1;transform:rotate(0deg) scale(1.25)}78%{opacity:.55;transform:rotate(16deg) scale(.65)}}
+  #luminous .lp-nebula{transition:translate .95s cubic-bezier(.2,.7,.2,1);translate:var(--sky-x,0) var(--sky-y,0)}
+  #luminous .lp-view[open]{animation:lp-open .3s ease-out}
+  @keyframes lp-open{from{opacity:0}}
+}
+@media(max-width:1050px){
+  #luminous .lp-shell{width:89%}
+  #luminous .lp-hero{grid-template-columns:55% 42%;gap:3%;min-height:auto;padding-block:72px}
+  #luminous .lp-story,#luminous .lp-studio{gap:6%}
+  #luminous .lp-invitation p{max-width:93%}
+  #luminous .lp-prose h2{font-size:clamp(2.15rem,4.4vw,3.4rem)}
+  #luminous .lp-story figcaption{display:grid;gap:4px}
+}
+@media(max-width:760px){
+  #luminous .lp-shell{width:min(88%,540px)}
+  #luminous .lp-mast{padding:18px 0;gap:12px}
+  #luminous .lp-logo{font-size:clamp(1rem,4.9vw,1.33rem);gap:7px}
+  #luminous .lp-logo small{font-size:9px;letter-spacing:.16em}
+  #luminous nav a:not(:last-child){display:none}
+  #luminous nav a:last-child{font-size:.82rem;gap:3px}
+  #luminous .lp-hero,#luminous .lp-story,#luminous .lp-studio,#luminous .lp-editions{grid-template-columns:100%;gap:40px;padding-block:66px}
+  #luminous .lp-hero{padding-top:48px;gap:50px}
+  #luminous h1{font-size:clamp(2.35rem,10.65vw,4rem);line-height:1.075}
+  #luminous .lp-invitation{padding:0;text-align:center}
+  #luminous .lp-invitation p{font-size:1.04rem;max-width:22em;margin:22px auto 24px;text-wrap:balance}
+  #luminous .lp-cta{padding:14px 21px;font-size:.93rem;gap:20px}
+  #luminous .lp-nebula{background-position:60% center;opacity:.86}
+  #luminous .lp-sky::before{background:linear-gradient(#06081b5e,#07071cb8 28%,transparent 60%)}
+  #luminous .lp-hero .lp-art{width:min(91%,370px)}
+  #luminous .lp-story figcaption{display:flex}
+  #luminous cite{font-size:1.13rem}
+  #luminous figcaption span{font-size:.7rem}
+  #luminous .lp-river{background-position:65% 50%;background-size:cover;padding:64px 0 145px;position:relative;isolation:isolate}
+  #luminous .lp-river::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#040618df,#040618b8 45%,transparent)}
+  #luminous blockquote{font-size:clamp(1.1rem,5.5vw,2.1rem)}
+  #luminous .lp-river p{font-size:.73rem}
+  #luminous .lp-end{gap:8px}
+  #luminous .lp-end .lp-link{font-size:.82rem;gap:4px}
+  #luminous .lp-studio h2 br{display:none}
+  #luminous .lp-studio,#luminous .lp-editions{gap:26px}
+  #luminous .lp-controls{gap:8px}
+  #luminous .lp-controls cite{font-size:1rem}
+}
+@media(max-width:420px){
+  #luminous .lp-mast nav a:last-child{gap:4px}
+  #luminous .lp-mast nav a:last-child span{display:none}
+  #luminous .lp-mast nav svg{height:16px}
+}
+@media(prefers-reduced-motion:reduce){#luminous *,#luminous *::after{transition:none!important;animation:none!important}}
+#luminous dl dd{font-weight:700;font-variant-numeric:tabular-nums}
+#luminous .lp-view .lp-detail{color:var(--gold)}
+#luminous .lp-view button[hidden]{display:none}
+#luminous .lp-view .lp-note{max-width:42ch;font:500 .94rem/1.5 var(--sans);color:var(--ink)}
+#luminous .lp-stage.lp-magnified img{cursor:grab}
+#luminous .lp-stage.lp-magnified img:active{cursor:grabbing}
+#luminous .lp-controls:has(p:not([hidden])) :is(cite,span){display:none}
+@media(max-width:600px){
+ #luminous .lp-view .lp-bar{gap:14px;padding:10px 12px}
+ #luminous .lp-view :is(.lp-detail,.lp-zoom,.lp-count){font-size:.83rem;letter-spacing:0}
+ #luminous .lp-view .lp-note{font-size:.84rem}
+}
+@media(max-width:360px){
+ #luminous .lp-bar{gap:7px}
+ #luminous .lp-view .lp-count{display:none}
+ #luminous .lp-view .lp-detail{margin-right:auto}
+ #luminous .lp-view .lp-close{margin-left:auto}
+ #luminous .lp-end .lp-link svg{display:none}
+ #luminous .lp-end .lp-link{font-size:.75rem}
+ #luminous .lp-story figcaption{display:grid}
+}
+@supports (animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  #luminous .lp-river i{position:absolute;inset:0;z-index:-1;
+    background:radial-gradient(ellipse closest-side,#fff8c86b,transparent 100%) 0 0/30% 65% no-repeat;
+    mix-blend-mode:soft-light;animation:lp-ripple linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+  @keyframes lp-ripple{0%{background-position:-35% 185%}45%{background-position:46% 65%}72%{background-position:83% -12%}100%{background-position:134% 74%}}
+ }
+}
+</style>
+<div id="luminous" class="lp">
+  <svg class="lp-symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="lp-star" viewBox="0 0 52 52">
+      <circle cx="26" cy="26" r="18.4" stroke-width=".8" fill="none"/>
+      <path d="M26 0 Q27 24 51 26 Q27 27 26 52 Q25 28 1 26 Q25 25 26 0" fill="currentColor" stroke="none"/>
+      <path d="M12 12 40 40M40 12 12 40" stroke-width=".85"/>
+    </symbol>
+    <symbol id="lp-next" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+    <symbol id="lp-expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7m-3 9H4v-6m0 6 7-7"/></symbol>
+    <symbol id="lp-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="lp-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  </svg>
+  <div class="lp-sky">
+    <div class="lp-nebula" aria-hidden="true"></div>
+    <div class="lp-shell">
+      <div class="lp-mast">
+        <a class="lp-logo" href="#luminous"><svg aria-hidden="true"><use href="#lp-star"/></svg><span>Luminous Portraits<small>By Tony Cecala</small></span></a>
+        <nav aria-label="Luminous Portraits">
+          <a href="#lp-gallery" data-open="0">Portraits</a>
+          <a href="#lp-studio">My process</a>
+          <a href="#lp-editions"><span>Editions &amp; </span>Pricing <svg aria-hidden="true"><use href="#lp-next"/></svg></a>
+        </nav>
+      </div>
+      <div class="lp-hero">
+        <div class="lp-invitation">
+          <h1>A portrait of the<br><em>light</em> they bring<br>to your life.</h1>
+          <p>Your photograph holds a moment. A Luminous Portrait brings their soul’s magic into view.</p>
+          <a href="#lp-gallery" data-open="0" class="lp-cta">Explore the portraits <svg aria-hidden="true"><use href="#lp-next"/></svg></a>
+        </div>
+        <figure class="lp-art" data-detail="0.5 0.34" data-label="See the reflections" data-note="A fine strand of light follows the curve of Cheyenne’s glasses.">
+          <a class="lp-picture" href="/luminous/assets/starlit-stylist.webp" data-open="0" aria-label="Enlarge Starlit Stylist">
+            <img width="1024" height="1536" fetchpriority="high" src="/luminous/assets/starlit-stylist.webp" alt="Cheyenne, with copper-lit curls and rose-gold glasses against deep indigo.">
+            <span><svg aria-hidden="true"><use href="#lp-expand"/></svg></span>
+          </a>
+          <figcaption><cite>Starlit Stylist</cite><span>Cheyenne</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+  <section class="lp-story lp-shell" id="lp-gallery" aria-labelledby="lp-story-title">
+    <figure class="lp-art" data-detail="0.43 0.88" data-label="Find the galaxy" data-note="A little stardust escapes from Kasia’s spoon and catches in her hair.">
+      <a class="lp-picture" href="/luminous/assets/spoonful-v03-ajc.webp" data-open="1" aria-label="Enlarge A Spoonful of the Universe">
+        <img width="1254" height="1254" loading="lazy" src="/luminous/assets/spoonful-v03-ajc.webp" alt="Kasia in pink cat ears, trying to keep a straight face as stardust curls from a tiny galaxy in her spoon.">
+        <span><svg aria-hidden="true"><use href="#lp-expand"/></svg></span>
+      </a>
+      <figcaption><cite>A Spoonful of the Universe</cite><span>Kasia</span></figcaption>
+    </figure>
+    <div class="lp-prose">
+      <h2 id="lp-story-title">The smile just before <em>the laugh.</em></h2>
+      <p>I love that Kasia’s portrait reflects the sheer playful delight she has for life. And there she is, with a whole galaxy in her spoon.</p>
+      <p>When you look through your photos, which one makes you smile back? That’s where I’d begin.</p>
+      <a class="lp-link" href="/luminous/assets/spoonful-v03-ajc.webp" data-open="1" data-zoom-detail>Find the galaxy <svg aria-hidden="true"><use href="#lp-expand"/></svg></a>
+    </div>
+  </section>
+  <div class="lp-river"><i aria-hidden="true"></i>
+    <div class="lp-shell">
+      <blockquote id="lp-light">Your image remains the foundation.<br><em>The light…your magic revealed.</em></blockquote>
+      <p>Tony Cecala</p>
+    </div>
+  </div>
+  <section id="lp-studio" class="lp-shell lp-studio" aria-labelledby="lp-studio-title">
+    <div class="lp-prose">
+      <h2 id="lp-studio-title">How I work <br>with <em>light.</em></h2>
+      <p>I start with the photograph you love. There’s a little lift in one cheek, perhaps, or a reflection in the eyes. I look for the details you’d recognize anywhere.</p>
+      <p>In my studio, I use a custom rendering engine I developed to follow the contours of the face with fine threads of light. As I work, I keep going back to the photograph. Is that still the smile you know?</p>
+      <details><summary>Inside the rendering process <svg aria-hidden="true"><use href="#lp-plus"/></svg></summary>
+        <p>My engine, RenderStudio, uses 3D mapping to estimate the curves of a face from a single photograph. It calculates how light builds up at different depths along those curves. I gently stretch the range of light and shadow using techniques originally developed for astrophotography. This reveals detail while keeping the eyes, mouth and expression in their original positions.</p>
+        <p>Cheyenne’s and Kasia’s portraits are early studies. I used AI image tools in developing them as I explored how to give light a shape of its own. For my self-portrait, I used AI to explore the backlighting, then brought detail from my original photograph back into the eyes and smile with RenderStudio. For Dad’s portrait, I used AI to explore the lighting and worked from a scan of the original print to bring back the texture of his face.</p>
+      </details>
+    </div>
+    <figure class="lp-art" id="lp-tony" data-detail="0.30 0.54" data-label="Follow the light" data-note="I love how the copper light slips beneath my cheekbone and turns blue along my jaw.">
+      <a class="lp-picture" href="/luminous/assets/tony-xiii-ajc.webp" data-open="2" aria-label="Enlarge Portrait of the Artist">
+        <img width="1536" height="1536" loading="lazy" src="/luminous/assets/tony-xiii-ajc.webp" alt="Tony Cecala smiling, his hair lit from behind in copper, with a fine blue glow along his jaw.">
+        <span><svg aria-hidden="true"><use href="#lp-expand"/></svg></span>
+      </a>
+      <figcaption><cite>Portrait of the Artist</cite><span>Tony</span></figcaption>
+      <a class="lp-link" href="/luminous/assets/tony-xiii-ajc.webp" data-open="2" data-zoom-detail>Follow the light <svg aria-hidden="true"><use href="#lp-expand"/></svg></a>
+    </figure>
+  </section>
+  <section id="lp-dad" class="lp-story lp-shell" aria-labelledby="lp-dad-title">
+    <figure class="lp-art" data-detail="0.495 0.43" data-label="See his eyes" data-note="The two little points of light in Dad’s eyes were there in the photograph.">
+      <a class="lp-picture" href="/luminous/assets/dad-1930-1989-xiii-ajc.webp" data-open="3" aria-label="Enlarge Dad, 1930-1989">
+        <img width="1536" height="1536" loading="lazy" src="/luminous/assets/dad-1930-1989-xiii-ajc.webp" alt="Tony’s father smiles beneath his mustache. Copper light edges his hair and a star shines on his cheek.">
+        <span><svg aria-hidden="true"><use href="#lp-expand"/></svg></span>
+      </a>
+      <figcaption><cite>Dad, 1930-1989</cite><span></span></figcaption>
+    </figure>
+    <div class="lp-prose">
+      <h2 id="lp-dad-title">The light in <em>his eyes.</em></h2>
+      <p>There’s Dad, with that little smile tucked under his mustache.</p>
+      <p>I let a little of the night sky show through his cheek. The two little points of light in his eyes were already there.</p>
+      <a class="lp-link" href="/luminous/assets/dad-1930-1989-xiii-ajc.webp" data-open="3" data-zoom-detail>See his eyes <svg aria-hidden="true"><use href="#lp-expand"/></svg></a>
+    </div>
+  </section>
+  <section id="lp-editions" class="lp-paper" aria-labelledby="lp-price-title">
+    <div class="lp-shell lp-editions">
+      <div>
+        <h2 id="lp-price-title">A portrait<br>to <em>give or keep.</em></h2>
+        <p>Choose a digital master to print as you wish, or a portrait printed on metal. I’ll share a private proof with you for approval before I deliver the file or send the portrait to print.</p>
+      </div>
+      <div class="lp-order">
+        <dl>
+          <div><dt>Digital master</dt><dd>$49</dd></div>
+          <div><dt>8 × 8 inch metal print</dt><dd>$129</dd></div>
+          <div><dt>12 × 12 inch metal print</dt><dd>$189</dd></div>
+        </dl>
+        <p>Prices in USD. Shipping and handling are extra for prints.</p>
+        <p><a class="lp-cta" href="https://tony.io/product/luminous-portraits/">Order your portrait <svg aria-hidden="true"><use href="#lp-next"/></svg></a></p>
+        <details><summary>Planning a surprise? <svg aria-hidden="true"><use href="#lp-plus"/></svg></summary>
+          <p>Give them a note inviting them to choose a favorite photograph with you. Before I begin, I’ll need their permission and the right to use the photo. I keep your portrait private unless I have separate permission to show it.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="lp-end lp-shell"><a class="lp-logo" href="#luminous"><svg aria-hidden="true"><use href="#lp-star"/></svg>Luminous Portraits</a><a class="lp-link" href="https://astraportrait.app/">Open Astra</a><a class="lp-link" href="#luminous">Back to top <svg class="lp-up" aria-hidden="true"><use href="#lp-next"/></svg></a></div>
+  <dialog class="lp-view" aria-label="Portrait gallery">
+    <div class="lp-bar">
+      <span class="lp-count"></span>
+      <button type="button" class="lp-detail"></button>
+      <button type="button" class="lp-zoom">Zoom in</button>
+      <button type="button" class="lp-close" aria-label="Close gallery" autofocus><svg aria-hidden="true"><use href="#lp-close"/></svg></button>
+    </div>
+    <div class="lp-stage"><img src="/luminous/assets/starlit-stylist.webp" alt="" draggable="false"></div>
+    <div class="lp-controls">
+      <button type="button" class="lp-prev" aria-label="Previous portrait"><svg aria-hidden="true"><use href="#lp-next"/></svg></button>
+      <div aria-live="polite" aria-atomic="true"><cite></cite><span></span><p class="lp-note" hidden></p></div>
+      <button type="button" class="lp-next" aria-label="Next portrait"><svg aria-hidden="true"><use href="#lp-next"/></svg></button>
+    </div>
+  </dialog>
+</div>
+
+<script>
+(() => {
+  const page = document.getElementById('luminous');
+  if (!page || page.dataset.ready) return;
+  page.dataset.ready = 'true';
+  const find = selector => page.querySelector(selector);
+  const sky = find('.lp-sky');
+  const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  sky.addEventListener('pointermove', e => {
+    if (!motion.matches || e.pointerType !== 'mouse') return;
+    const box = sky.getBoundingClientRect();
+    sky.style.setProperty('--sky-x', ((e.clientX-box.left)/box.width-.5)*-26+'px');
+    sky.style.setProperty('--sky-y', ((e.clientY-box.top)/box.height-.5)*-18+'px');
+  });
+  sky.addEventListener('pointerleave', () => {
+    sky.style.removeProperty('--sky-x');
+    sky.style.removeProperty('--sky-y');
+  });
+  const view = find('.lp-view');
+  if (!view.showModal) return;
+  const stage = find('.lp-stage'), photo = stage.querySelector('img');
+  const works = Array.from(page.querySelectorAll('.lp-art'), art => ({
+    image:art.querySelector('img'), title:art.querySelector('cite').textContent,
+    name:art.querySelector('figcaption span').textContent, ...art.dataset
+  }));
+  const zoomButton = find('.lp-zoom');
+  let current = 0;
+  const detail = find('.lp-detail'), note = find('.lp-note');
+  function zoom(on, event, guided = false) {
+    const box = photo.getBoundingClientRect();
+    const original = works[current].image;
+    const scale = Math.min(stage.clientWidth/original.width,stage.clientHeight/original.height);
+    const width = original.width*scale, height = original.height*scale;
+    const [focusX,focusY] = guided ? works[current].detail.split(' ').map(Number) : [.5,.5];
+    const factor = guided ? 3.15 : 2.4;
+    const x = event ? (event.clientX-box.left-box.width/2)/width+.5 : focusX;
+    const y = event ? (event.clientY-box.top-box.height/2)/height+.5 : focusY;
+    stage.style.setProperty('--wide', Math.max(stage.clientWidth,width*factor)+'px');
+    stage.style.setProperty('--tall', Math.max(stage.clientHeight,height*factor)+'px');
+    stage.classList.toggle('lp-magnified',on);
+    zoomButton.textContent = on ? 'Fit portrait' : 'Zoom in';
+    stage.tabIndex = on ? 0 : -1;
+    note.hidden = !guided;
+    detail.hidden = guided || !works[current].detail;
+    if (guided) zoomButton.focus({preventScroll:true});
+    stage.scrollTo(on ? stage.scrollWidth/2+(x-.5)*width*factor-stage.clientWidth/2 : 0,
+                   on ? stage.scrollHeight/2+(y-.5)*height*factor-stage.clientHeight/2 : 0);
+  }
+  function show(index) {
+    current = (index + works.length) % works.length;
+    const work = works[current];
+    detail.textContent = work.label;
+    note.textContent = work.note;
+    photo.src = work.image.src;
+    photo.alt = work.image.alt;
+    find('.lp-controls cite').textContent = work.title;
+    find('.lp-controls span').textContent = work.name;
+    find('.lp-count').textContent = (current+1)+' / '+works.length;
+    zoom(false);
+    if (motion.matches) photo.animate([{opacity:.45},{opacity:1}],{duration:300,easing:'ease-out'});
+  }
+  page.querySelectorAll('[data-open]').forEach(link => link.addEventListener('click',e => {
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;
+    e.preventDefault();
+    view.showModal();
+    show(Number(link.dataset.open));
+    if(link.hasAttribute('data-zoom-detail')) zoom(true,null,true);
+  }));
+  const enlarged = () => stage.classList.contains('lp-magnified');
+  find('.lp-close').onclick = () => view.close();
+  find('.lp-prev').onclick = () => show(current-1);
+  find('.lp-next').onclick = () => show(current+1);
+  zoomButton.onclick = () => zoom(!enlarged());
+  detail.onclick = () => zoom(true,null,true);
+  let drag, moved = false;
+  photo.onpointerdown = e => {
+    moved = false;
+    if (!enlarged() || e.pointerType !== 'mouse' || e.button !== 0) return;
+    photo.setPointerCapture(e.pointerId);
+    drag = [e.clientX,e.clientY,stage.scrollLeft,stage.scrollTop];
+  };
+  photo.onpointermove = e => {
+    if(!drag) return;
+    const dx = e.clientX-drag[0], dy = e.clientY-drag[1];
+    if(Math.hypot(dx,dy)>4) moved=true;
+    if(moved) stage.scrollTo(drag[2]-dx,drag[3]-dy);
+  };
+  photo.onlostpointercapture = () => { drag = null; };
+  photo.onclick = e => { if(!moved) zoom(!enlarged(),e); };
+  window.addEventListener('resize',()=>{ if(view.open && enlarged()) zoom(false); });
+  view.addEventListener('keydown',e => {
+    if(enlarged() && e.target===stage) return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault();
+      show(current+(e.key==='ArrowLeft'?-1:1));
+    }
+  });
+  let touch;
+  stage.addEventListener('touchstart',e => {touch=e.touches.length===1&&!enlarged()?e.touches[0]:null},{passive:true});
+  stage.addEventListener('touchend',e => {
+    if(!touch) return;
+    const dx=e.changedTouches[0].clientX-touch.clientX, dy=e.changedTouches[0].clientY-touch.clientY;
+    touch=null;
+    if(Math.abs(dx)>55 && Math.abs(dx)>2*Math.abs(dy)) show(current+(dx>0?-1:1));
+  },{passive:true});
+})();
+</script>
+</main></body></html>

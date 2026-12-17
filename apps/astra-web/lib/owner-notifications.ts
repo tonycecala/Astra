@@ -58,7 +58,7 @@ export async function deliverOwnerNotifications(database: AstraDb, to: string, s
         text: [test ? "Your Astra activity notices are connected. Customer sign-ins and completed reports will be checked every five minutes." : report ? "A customer completed a report." : "A customer signed in to Astra.",
           `Account: ${event.email}`, `Time: ${new Date(event.occurred_at).toISOString()}`,
           ...(report ? [`Report type: ${event.report_type ?? "report"}`, `Report ID: ${event.entity_id}`] : []),
-          "Admin: https://astraportrait.com/admin",
+          "Admin: https://astraportrait.app/admin",
           "Private report content and birth details are not included in these notices."].join("\n"),
         idempotencyKey: `astra-owner/${event.id}`
       });

@@ -35,6 +35,9 @@ function otpSubject(type: "sign-in" | "email-verification" | "forget-password" |
 export const auth = betterAuth({
   appName: "Astra",
   baseURL: authBaseUrl(),
+  ...(authBaseUrl() === "https://astraportrait.app" ? {
+    trustedOrigins: ["https://astraportrait.com", "https://www.astraportrait.com"]
+  } : {}),
   secret: authSecret(),
   rateLimit: {
     // The exhaustive browser matrix can exceed Better Auth's global request
